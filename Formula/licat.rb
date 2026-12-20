@@ -1,12 +1,12 @@
 class Licat < Formula
   desc ""
   homepage ""
-  version "v0.0.9"
+  version "v0.0.11"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/enuesaa/licat/releases/download/v0.0.9/licat-x86_64-apple-darwin.tar.gz"
-      sha256 "2b3dc66818a962d6deefaa3670f963b17bf5e16688c0eb253f382b5372243409"
+      url "https://github.com/enuesaa/licat/releases/download/v0.0.11/licat-x86_64-apple-darwin.tar.gz"
+      sha256 "d9a4d59e228d9833756a4828a1824bd39cd3226312b1240deffa81480936add9"
 
       def install
         bin.install "licat"
@@ -14,8 +14,8 @@ class Licat < Formula
     end
 
     if Hardware::CPU.arm?
-      url "https://github.com/enuesaa/licat/releases/download/v0.0.9/licat-aarch64-apple-darwin.tar.gz"
-      sha256 "5ed44fbab71e2717555cbc3a8792d8e0e82a6022133198e64c577f21630e227c"
+      url "https://github.com/enuesaa/licat/releases/download/v0.0.11/licat-aarch64-apple-darwin.tar.gz"
+      sha256 "108c5e0fd77a23bf63e16dace9e46b89a685143c87dc7a6dfc13ef5a9aacadc6"
 
       def install
         bin.install "licat"
